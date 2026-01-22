@@ -1,0 +1,159 @@
+/* Dasar Styling */
+body {
+    margin: 0;
+    padding: 20px;
+    font-family: 'Segoe UI', Arial, sans-serif;
+    background-color: #f0d629;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+}
+
+/* Wadah Poster */
+.poster-wrapper {
+    position: relative;
+    max-width: 500px;
+    width: 100%;
+    border-radius: 20px;
+    box-shadow: 0 15px 40px rgba(0, 0, 0, 0.25);
+    overflow: hidden;
+}
+
+.main-poster {
+    width: 100%;
+    height: auto;
+    display: block;
+}
+
+/* Tombol Beli */
+.btn-beli-container {
+    position: absolute;
+    bottom: 14%;
+    left: 50%;
+    transform: translateX(-50%);
+    width: 80%;
+    text-align: center;
+    z-index: 10;
+}
+
+.btn-beli {
+    display: inline-block;
+    background-color: #ed1c24;
+    color: white;
+    padding: 12px 30px;
+    border-radius: 50px;
+    font-weight: bold;
+    font-size: 18px;
+    border: 2px solid white;
+    cursor: pointer;
+    transition: all 0.3s ease;
+    box-shadow: 0 4px 15px rgba(237, 28, 36, 0.5);
+}
+
+.btn-beli:hover {
+    transform: scale(1.05);
+    background-color: #c4121a;
+}
+
+/* Popup / Modal */
+.modal-overlay {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background: rgba(0, 0, 0, 0.85);
+    display: none;
+    /* Default sembunyi */
+    justify-content: center;
+    align-items: center;
+    z-index: 1000;
+    padding: 20px;
+}
+
+.modal-content {
+    background: white;
+    width: 100%;
+    max-width: 400px;
+    border-radius: 20px;
+    padding: 25px;
+    position: relative;
+    animation: slideUp 0.3s ease-out;
+}
+
+@keyframes slideUp {
+    from {
+        transform: translateY(30px);
+        opacity: 0;
+    }
+
+    to {
+        transform: translateY(0);
+        opacity: 1;
+    }
+}
+
+.close-btn {
+    position: absolute;
+    top: 15px;
+    right: 20px;
+    font-size: 28px;
+    cursor: pointer;
+    color: #333;
+}
+
+.modal-content h2 {
+    margin: 0 0 20px;
+    text-align: center;
+    color: #ed1c24;
+}
+
+/* List Tiket */
+.ticket-list {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+}
+
+.ticket-item {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 15px;
+    background: #f9f9f9;
+    border-radius: 10px;
+    border: 1px solid #eee;
+}
+
+.ticket-info h4 {
+    margin: 0;
+    color: #333;
+}
+
+.ticket-info p {
+    margin: 5px 0 0;
+    color: #ed1c24;
+    font-weight: bold;
+}
+
+.btn-pilih {
+    background: #333;
+    color: white;
+    border: none;
+    padding: 8px 15px;
+    border-radius: 5px;
+    cursor: pointer;
+}
+
+/* Responsive Mobile */
+@media (max-width: 600px) {
+    .btn-beli {
+        font-size: 16px;
+        padding: 10px 20px;
+    }
+
+    .modal-content {
+        padding: 20px;
+    }
+}

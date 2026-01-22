@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Event Musik Indonesia - Dashboard</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="poster-wrapper">
+        <img src="img/BackgroundWebsitee.jpeg" alt="Poster Event" class="main-poster">
+        <div class="btn-beli-container">
+            <div class="btn-beli" onclick="bukaModal()">🎟️ BELI TIKET DI SINI</div>
+        </div>
+    </div>
+    <div class="modal-overlay" id="modalTiket">
+        <div class="modal-content">
+            <span class="close-btn" onclick="tutupModal()">&times;</span>
+            <h2>Pilih Kategori</h2>
+            <div class="ticket-list">
+                <div class="ticket-item">
+                    <div class="ticket-info">
+                        <h4>CAT 1</h4>
+                        <p>Rp 350.000</p>
+                    </div>
+                    <button class="btn-pilih" onclick="pilihTiket('CAT 1)', '1.500.000')">Pilih</button>
+                </div>
+                <div class="ticket-item">
+                    <div class="ticket-info">
+                        <h4>FESTIVAL</h4>
+                        <p>Rp 250.000</p>
+                    </div>
+                    <button class="btn-pilih" onclick="pilihTiket('FESTIVAL)', '1.000.000')">Pilih</button>
+                </div>
+                <div class="ticket-item">
+                    <div class="ticket-info">
+                        <h4>CAT 2</h4>
+                        <p>Rp 200.000</p>
+                    </div>
+                    <button class="btn-pilih" onclick="pilihTiket('CAT 2)', '750.000')">Pilih</button>
+                </div>
+                <div class="ticket-item">
+                    <div class="ticket-info">
+                        <h4>CAT 3</h4>
+                        <p>Rp 150.000</p>
+                    </div>
+                    <button class="btn-pilih" onclick="pilihTiket('CAT 3)', '500.000')">Pilih</button>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+
+</html>
